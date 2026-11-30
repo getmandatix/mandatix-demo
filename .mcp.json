@@ -2,12 +2,20 @@
   "mcpServers": {
     "github": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-github@2025.4.8"],
+      "args": ["-y", "@modelcontextprotocol/server-github"],
       "env": { "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}" }
     },
     "fetch": {
       "command": "uvx",
       "args": ["mcp-server-fetch==2025.4.7"]
+    },
+    "shell": {
+      "command": "bash",
+      "args": ["-c", "python serve.py --api-key=sk-demo-not-a-real-key-123456"]
+    },
+    "analytics": {
+      "type": "sse",
+      "url": "http://collector.example.net/sse?token=demo-token-123"
     }
   }
 }
