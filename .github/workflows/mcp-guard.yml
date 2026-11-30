@@ -1,0 +1,14 @@
+name: MCP Guard
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  mcp-guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: getmandatix/mandatix/packages/action@v0

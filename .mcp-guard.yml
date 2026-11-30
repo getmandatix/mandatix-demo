@@ -1,0 +1,5 @@
+version: 1
+servers: { deny: [shell] }
+commands: { allow: [npx, uvx, docker] }
+endpoints: { allow: ["*.githubcopilot.com"] }
+fail_on: high
